@@ -41,7 +41,7 @@ Este repositorio documenta también mi proceso de aprendizaje autónomo en progr
 | Notebook | Topic | Status |
 |---|---|---|
 | 00 | Data Science Fundamentals | First draft |
-| 01 | Environment Setup | Planned |
+| 01 | Environment Setup | Completed |
 
 ## Technologies
 
