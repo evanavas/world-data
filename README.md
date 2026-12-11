@@ -42,6 +42,7 @@ Este repositorio documenta también mi proceso de aprendizaje autónomo en progr
 |---|---|---|
 | 00 | Data Science Fundamentals | First draft |
 | 01 | Environment Setup | Completed |
+| 02 | Data Extraction | Completed |
 
 ## Technologies
 
