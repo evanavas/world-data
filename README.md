@@ -43,9 +43,9 @@ Este repositorio también documenta mi aprendizaje autónomo paso a paso en prog
 
 | Cuaderno | Tema | Estado |
 | :--- | :--- | :--- |
-| `00` | Fundamentos de Ciencia de Datos | 🟠 Primer borrador |
-| `01` | Configuración del entorno | 🟢 Completado |
-| `02` | Extracción de datos | 🟢 Completado |
+| `00` | Data Science Fundamentals | 🟠 Primer borrador |
+| `01` | Environment Setup | 🟢 Completado |
+| `02` | Data Extraction | 🟢 Completado |
 
 ## 🔸 // Metodología
 
